@@ -6,7 +6,7 @@ To release a new version of the [salt-netapi-client](https://github.com/SUSE/sal
 - Commit those two changes with one commit (e.g. `"Update version to x.y.z in pom.xml and README.md"`).
 - Push this commit directly to `master` or create a PR (if review is wanted) and merge.
 - Tag the new version referencing that commit in `master` and push the tag: `git tag v[x.y.z] && git push origin v[x.y.z]`.
-- Wait for the new release to be created by Travis, see [Releases](https://github.com/SUSE/salt-netapi-client/releases).
+- Wait for the new release to be created by Github Actions, see [Releases](https://github.com/SUSE/salt-netapi-client/releases).
 - Edit the [release notes](https://github.com/SUSE/salt-netapi-client/releases) manually.
 - Increase the version in `pom.xml` to the next `*-SNAPSHOT` and push the changes to `master` or create a PR for review.
 
@@ -36,4 +36,3 @@ Update other codebases (e.g. Uyuni):
 - Implement a patch to update Uyuni to work with the newly released version of the library.
 - This involves the removal of duplicated classes that were used for temporary fixes, making use of new library features, etc.
 - Update the ivy file in `master` branch (`./java/buildconf/ivy/ivy-suse.xml`) according to the new version.
-- For `Manager-4.0` and older versions: extract the new jar file from the RPM and upload it to the ivy repo.
