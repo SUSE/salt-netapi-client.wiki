@@ -16,7 +16,7 @@ Release to maven central (requires valid credentials for the `ossrh` server in `
 - Pull the latest changes and checkout the version tag to be released: `git checkout v[x.y.z]`.
 - Run `mvn clean deploy -Dtest=\!*DockerTest.java` for deployment (excluding docker tests to run locally).
 - Check [staging repositories](https://oss.sonatype.org/#stagingRepositories) to verify the uploaded artifacts.
-- Run `mvn nexus-staging:release` for release or `mvn nexus-staging:drop` to drop the deployment.
+- Run `mvn nexus-staging:release -DstagingRepositoryId=XXX` for release or `mvn nexus-staging:drop` to drop the deployment.
 
 Update the RPM package:
 
