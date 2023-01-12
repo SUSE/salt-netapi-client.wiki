@@ -22,14 +22,14 @@ Update the RPM package:
 
 - Branch the package from [OBS](https://build.opensuse.org/package/show/systemsmanagement:Uyuni:Master/salt-netapi-client).
 - Checkout the branched package locally using `osc co`.
-- Clone the package sources git repository.
+- ~Clone the package sources git repository.~
 - Download the new sources as tarball from [Releases](https://github.com/SUSE/salt-netapi-client/releases).
-- Use `tetra` on the package sources to update the kit package, spec files and source archive.
-- Sync back the results (package sources in `./packages`) with OBS while updating the changelog (`salt-netapi-client.changes`).
+- ~Use `tetra` on the package sources to~ update the ~kit package,~ spec file, source archive and changelog.
+- ~Sync back the results (package sources in `./packages`) with OBS while updating the changelog (`salt-netapi-client.changes`).~
 - Make sure to remove patches from the package that are becoming obsolete with the new version.
 - Commit the package to your branch (`osc ci`) and create an SR.
-- Copy the package (`osc copypac`) to all relevant places, i.e. `Head`, `4.1` or `4.0`, or create additional SRs accordingly.
-- Commit back any changes that were made to the package sources.
+- Copy the package (`osc copypac`) to all relevant places, i.e. `Head`, `4.3` or `4.2`, or create additional SRs accordingly.
+- ~Commit back any changes that were made to the package sources.~
 
 Update other codebases (e.g. Uyuni):
 
